@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books - Online Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<h1>Online Library</h1>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="books.html">Books</a></li>
+<li><a href="login.html" id="logoutBtn">Logout</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="book-section">
+<h2>Library Books</h2>
+
+<div id="adminPanel" class="admin-panel">
+<h3>Admin Panel</h3>
+<input type="text" id="bookTitle" placeholder="Book Title">
+<input type="text" id="bookAuthor" placeholder="Author">
+<textarea id="bookContent" placeholder="Book Content (use || for new pages)"></textarea>
+<button id="addBook" class="btn">Add Book</button>
+</div>
+
+<div class="search-bar">
+<input type="text" id="searchInput" placeholder="Search Books">
+</div>
+
+<div id="bookList" class="book-list"></div>
+</section>
+
+
+<div id="readModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalContent"></p>
+    <div class="page-controls">
+      <button id="prevPage" class="btn">Previous</button>
+      <button id="nextPage" class="btn">Next</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

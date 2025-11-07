@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Library System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<h1>Online Library</h1>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="books.html">Books</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h2>Welcome to the Online Library System</h2>
+<p>Read and View Books Anytime, Anywhere.</p>
+<button id="exploreBtn" class="btn">Read & View Books</button>
+</div>
+</section>
+
+<script>
+document.getElementById("exploreBtn").addEventListener("click", () => {
+  const user = localStorage.getItem("currentUser");
+  if (!user) {
+    window.location.href = "login.html";
+  } else {
+    window.location.href = "books.html";
+  }
+});
+</script>
+</body>
